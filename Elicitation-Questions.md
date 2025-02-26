@@ -1,5 +1,8 @@
 # Elicitation Question to Understand the Project Scope
 1. What is the main goal or objective of the project?
+> * Research,  discovery, solving things, studying
+> * All the features should help to put things and create connections 
+> * Connecting the information will be the critical part
 2. Who are the primary stakeholders or users for this project?
 3. What are the key problems or challenges the project aims to address?
 4. What is the expected outcome or success criteria for this project?
