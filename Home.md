@@ -8,7 +8,7 @@
 
 # Requirements Engineering Process
 > - [Determine Requirements](Requirements)
-> - [Requirement Specifications](Requirement Specifications)
+> - [Requirment Specifications](https://github.com/esranrzm/SWE573_SPRING25/wiki/Requirement-Specification)
 
 # MockUps
 > - [Design mockups](Mockups)
