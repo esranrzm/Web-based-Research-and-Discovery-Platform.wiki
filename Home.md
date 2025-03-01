@@ -8,6 +8,7 @@
 
 # Requirements Engineering Process
 > - [Determine Requirements](Requirements)
+> - [Requirement Specifications](Requirement specification)
 
 # MockUps
 > - [Design mockups](Mockups)
