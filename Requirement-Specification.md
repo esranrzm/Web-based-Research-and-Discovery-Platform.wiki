@@ -1,77 +1,81 @@
-# Specifications
+## 1. Research, Discovery, and Problem Solving
+### 1.1 Facilitate Information Addition and Connection
+> ##### 1.1.1 The system shall enable users to add new information seamlessly.
+> ##### 1.1.2 The system shall allow users to create and manage connections between different pieces of information.
+> ##### 1.1.3 The system shall notify users of potential duplicate or related content.
 
-## Objectives
-1. Research, discovery, solving problems, and studying.
-2. All features should facilitate adding information and creating connections.
-3. Connecting information is crucial.
+### 1.2 Organizing Information and Enabling Collective Intelligence
+> ##### 1.2.1 The system shall allow users to structure research data efficiently.
+> ##### 1.2.2 The system shall provide tools such as chartjs or D3js to visualize and link different data points.
+> ##### 1.2.3 The system shall enable collaborative research and shared investigations.
 
-## Stakeholders and Users
-1. **Users:** Curious individuals who engage in research.
-2. **Stakeholder:** You are the primary stakeholder.
+## 2. Skaeholders and Users
+### 2.1 User Roles
+> ##### 2.1.1 The system shall support two user roles: Admin and Regular User.
+> ##### 2.1.2 The system shall allow Regular Users to create and contribute (make a comment) to research projects.
+> ##### 2.1.3 The system shall allow Admins to remove users and content when necessary.
+### 2.2 Project Leadership
+> ##### 2.2.1 The primary decision-maker for the project is the stakeholder (developer).
 
-## Key Challenges
-1. Organizing information and enabling collective intelligence.
-2.  Helping people collaborate and investigate together.
+## 3. Platform Availbality
+### 3.1 Web Application Accessibility
+> ##### 3.1.1 The system shall be available as a web application.
+> ##### 3.1.2 The system shall be available only with the internet connection
 
-## Expected Outcome / Success Criteria
-1. The platform is user-friendly and functions without issues.
-2. Information is successfully interconnected.
-3. The system effectively serves as a research-oriented platform.
+## 4. User Information Management
+### 4.1 User Profile Details
+> ##### 4.1.1 The system shall require users to provide profile information including:
 
-## Platform Availability
-1. The project will be available as a **web application**.
+> > ##### * Skills
+> > ##### * Name
+> > ##### * Surname
+> > ##### * Email
+> > ##### * Password
+> > ##### * Age
+> > ##### * Gender
 
-## User Information
-1. Users must provide the following profile information:
-  * **Skills**
-  * **Name**
-  * **Surname**
-  * **Email**
-  * **Password**
-  * **Age**
-  * **Gender**
+> ##### 4.1.2 The system shall allow users to update their profile information.
 
-## User Roles and Permissions
-1. **Admin Role:**
-  * Can remove users and content.
-2. **Regular User:**
-  * Can create new research.
-  * Other users can join and contribute to research projects.
+## 5. Data Management
+### 5.1 Storing and Managing Data
+> ##### 5.1.1 The system shall allow users to store and manage diverse data types.
+> ##### 5.1.2 The system shall support flexible formats for data storage and linking. It can be dictionary, array of connection pairs, etc.
+### 5.2 Structuring and Linking Information
+> ##### 5.2.1 The system shall utilize network-based or graph-based storage for connecting information.
+> ##### 5.2.2 The system shall resemble a crime-solving board, allowing users to progressively add and link findings.
 
-## Data Management
-1. The system should allow users to store and manage diverse data types.
-2. The system should be flexible enough to handle various information formats.
-3. Duplication of data may occur but does not need to be addressed at this stage.
+## 6. Search and Filtering
+### 6.1 Content Search and Tag Filtering
+> ##### 6.1.1 The system shall allow users to search for content on the home page.
+> ##### 6.1.2 The system shall enable tag-based filtering for research projects.
+> ##### 6.1.3 The system shall display only 10 matching results per page.
+> ##### 6.1.4 The system shall allow users to navigate between search results.
+> ##### 6.1.5 The system shall notify users when no matching results are found.
 
-## Search and Filtering
-1. Users should be able to search for content on the home page.
-2. Tag-based filtering should be available for research projects.
+## 7. User Authentication
+### 7.1 Login and Registration
+> ##### 7.1.1 The system shall include login and registration functionality.
+> ##### 7.1.2 The system shall not require complex authentication methods.
 
-## User Authentication
-1. The system must include login and registration functionality.
-2. No complex authentication methods are required.
+## 8. Language Support
+### 8.1 Supported Languages
+> ##### 8.1.1 The system shall be available in English only.
 
-## Language Support
-1. The platform will be available in **English only**.
+## 9. Error Handling
+### 9.1 Display Informational Messages
+> ##### 9.1.1 The system shall display informational messages to users in case of errors, crashes, or downtime.
 
-## Error Handling
-1. The system should display **informational messages** to users in case of errors, crashes, or downtime.
+## 10. Deployment and Infrastructure
+### 10.1 Cloud Deployment
+> ##### 10.1.1 The project must be deployed to a cloud-based environment.
+> ##### 10.1.2 The project must be Dockerized for easy deployment and scalability.
 
-## Internet Connectivity
-1. The system is designed for **online use only** and does not require offline functionality.
+## 11. Documentation and Collaboration
+### 11.1 Maintaining Project Records
+> ##### 11.1.1 The system shall require regular updates to the project wiki.
+> ##### 11.1.2 The system shall include user stories and use case scenarios.
+> ##### 11.1.3 The system shall provide technical documentation and user manuals.
 
-## Data Storage and Database
-1. The system should utilize **network-based or graph-based storage** for connecting information.
-2. The approach should resemble a **crime-solving board**, where users progressively add and link new findings.
 
-## Deployment and Infrastructure
-1. The project must be deployed to a cloud-based environment.
-2. The project must be **Dockerized** for easy deployment and scalability.
 
-## Decision Making
-1. You are the **primary decision-maker** for the project.
 
-## Documentation and Collaboration
-1. Regularly update the project **wiki**.
-2. Maintain user stories and use case scenarios.
-3. Provide necessary **technical documentation** and **user manuals**.
