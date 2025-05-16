@@ -17,4 +17,4 @@
 > - [WorkPlan](Workplan)
 
 # Deliverables
-> - [Final Deliberables](Final Deliberables)
+> - [Final Deliberables](https://github.com/esranrzm/SWE573_SPRING25/wiki/Final-Deliberables)
