@@ -17,4 +17,4 @@
 > - [WorkPlan](Workplan)
 
 # Deliverables
-> - [Final Deliberables] (Final Deliberables)
+> - [Final Deliberables](Final Deliberables)
