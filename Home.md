@@ -15,3 +15,6 @@
 
 # WorkPlan & Timeline
 > - [WorkPlan](Workplan)
+
+# Deliverables
+> - [Final Deliberables] (Final Deliberables)
